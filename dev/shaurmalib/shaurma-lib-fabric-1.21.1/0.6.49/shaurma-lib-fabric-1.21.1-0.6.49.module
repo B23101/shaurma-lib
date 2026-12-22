@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.shaurmalib",
+    "module": "shaurma-lib-fabric-1.21.1",
+    "version": "0.6.49",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "shaurma-lib-fabric-1.21.1-0.6.49.jar",
+          "url": "shaurma-lib-fabric-1.21.1-0.6.49.jar",
+          "size": 789409,
+          "sha512": "0d055cbeded76b726b8487e05c724246dea8a32e2590f033e69ee5d68b0a7314d9cf1db3e5e7015bd6d28f7be098aacd3c739136045b3605ad88d2488680a4e6",
+          "sha256": "28c515d30d96339ef4106d4ecd0fdb76b0180989cf274cf8bf4b6df44aa7d644",
+          "sha1": "9fd3de1d379f9b58778d1efae30d6aeef23e96b4",
+          "md5": "de09f573f8158cb28a71b360d09aec9f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.18.4"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.116.8+1.21.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "shaurma-lib-fabric-1.21.1-0.6.49.jar",
+          "url": "shaurma-lib-fabric-1.21.1-0.6.49.jar",
+          "size": 789409,
+          "sha512": "0d055cbeded76b726b8487e05c724246dea8a32e2590f033e69ee5d68b0a7314d9cf1db3e5e7015bd6d28f7be098aacd3c739136045b3605ad88d2488680a4e6",
+          "sha256": "28c515d30d96339ef4106d4ecd0fdb76b0180989cf274cf8bf4b6df44aa7d644",
+          "sha1": "9fd3de1d379f9b58778d1efae30d6aeef23e96b4",
+          "md5": "de09f573f8158cb28a71b360d09aec9f"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "shaurma-lib-fabric-1.21.1-0.6.49-sources.jar",
+          "url": "shaurma-lib-fabric-1.21.1-0.6.49-sources.jar",
+          "size": 450656,
+          "sha512": "b8347697db481e967264bdfc15adb471bb8480cc6facccc7915ef6daf918dd28b15e592f303a97905681ee0a72614020f95be814b46b24fb63534d894866d481",
+          "sha256": "a64a31b56e2894dc560453ccafa9ee8c36cc6253552f25aa7a9a056f5fbe814a",
+          "sha1": "f6f9340201d6a8d8e2b9a3b609cfb153e0d1f900",
+          "md5": "6d107aac1c00f374fe97857b221de632"
+        }
+      ]
+    }
+  ]
+}
