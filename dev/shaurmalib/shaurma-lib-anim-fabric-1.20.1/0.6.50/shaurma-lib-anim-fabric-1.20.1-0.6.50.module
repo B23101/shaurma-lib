@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.shaurmalib",
+    "module": "shaurma-lib-anim-fabric-1.20.1",
+    "version": "0.6.50",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "shaurma-lib-anim-fabric-1.20.1-0.6.50.jar",
+          "url": "shaurma-lib-anim-fabric-1.20.1-0.6.50.jar",
+          "size": 689756,
+          "sha512": "559126bc268e2fcda937400d19f302cafd06c0f0a2eafea907aeb7acdeb9d71d54e2e8a6fbfb52753d48af7281d012870c1aacbc99e0a15b0664a5a3ca237367",
+          "sha256": "c6a8610174c6e691c34ff67f530d0a7530c0da38ef63c801b3c338120c964bbc",
+          "sha1": "0b7d955a0b9b48504490544aa6abf8cf84b024df",
+          "md5": "2a4173eaab96054a4fdd306afb1e1918"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.15.11"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.92.2+1.20.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "shaurma-lib-anim-fabric-1.20.1-0.6.50.jar",
+          "url": "shaurma-lib-anim-fabric-1.20.1-0.6.50.jar",
+          "size": 689756,
+          "sha512": "559126bc268e2fcda937400d19f302cafd06c0f0a2eafea907aeb7acdeb9d71d54e2e8a6fbfb52753d48af7281d012870c1aacbc99e0a15b0664a5a3ca237367",
+          "sha256": "c6a8610174c6e691c34ff67f530d0a7530c0da38ef63c801b3c338120c964bbc",
+          "sha1": "0b7d955a0b9b48504490544aa6abf8cf84b024df",
+          "md5": "2a4173eaab96054a4fdd306afb1e1918"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "shaurma-lib-anim-fabric-1.20.1-0.6.50-sources.jar",
+          "url": "shaurma-lib-anim-fabric-1.20.1-0.6.50-sources.jar",
+          "size": 410493,
+          "sha512": "4932b7b15ea67ff932877ebe485a049a78e876b3ff3c11c371a32591f550b754ed82df2320fd9d3971ec1525a944588abad2247b985d02dc357753d2af925a57",
+          "sha256": "ee7c1dec63b4753d077122ce45c3f0c8160d957ea2dc5850a3b55179edb30c18",
+          "sha1": "2df4a5d8a20fc9096316d18632dfae8fa25a0ae1",
+          "md5": "07ebb9a5193e77d36ee1fd4643655d94"
+        }
+      ]
+    }
+  ]
+}
