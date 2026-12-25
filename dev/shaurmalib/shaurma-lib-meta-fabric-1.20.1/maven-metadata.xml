@@ -3,8 +3,8 @@
   <groupId>dev.shaurmalib</groupId>
   <artifactId>shaurma-lib-meta-fabric-1.20.1</artifactId>
   <versioning>
-    <latest>0.6.71</latest>
-    <release>0.6.71</release>
+    <latest>0.6.72</latest>
+    <release>0.6.72</release>
     <versions>
       <version>0.5.0</version>
       <version>0.6.0</version>
@@ -49,7 +49,8 @@
       <version>0.6.69</version>
       <version>0.6.70</version>
       <version>0.6.71</version>
+      <version>0.6.72</version>
     </versions>
-    <lastUpdated>20261225114031</lastUpdated>
+    <lastUpdated>20261225115520</lastUpdated>
   </versioning>
 </metadata>
