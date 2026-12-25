@@ -27,11 +27,11 @@
         {
           "name": "shaurma-lib-fabric-1.21.1-0.6.70.jar",
           "url": "shaurma-lib-fabric-1.21.1-0.6.70.jar",
-          "size": 939538,
-          "sha512": "998ebbae594b352bf9ef0642484a1f0cdcca1b6327b1c7e2bce19dbf201248170402c8a517061a66c6c4dcf8d975dbeec0715ce6e253eec6417b0b132926d231",
-          "sha256": "24bfa004d67fddc909f5288cb4cdbf9a14ed15b3dc2fecdb5e8f73c650214b07",
-          "sha1": "8e9dd70a759143ee43dda706f29c41d77f97408d",
-          "md5": "b20b03d6f286edc2f99c83f9e971a183"
+          "size": 939612,
+          "sha512": "949036225ad6035d0f50ef0b3c3e187e78ea7d0f39bb9a9cb3b63c314c72c7704a904981ef79dc050a3eafe5b8432732242751e678bcc0cbd611ac00f396a61f",
+          "sha256": "f3025489baadfca1bd7aee40543491f943a40f924c812fde9eb96180ffb0a10a",
+          "sha1": "d19d92f289be316e5e7ce45936f922d1681b81ae",
+          "md5": "5f03d5a5c8081ea6131cc932d4989b70"
         }
       ]
     },
@@ -64,11 +64,11 @@
         {
           "name": "shaurma-lib-fabric-1.21.1-0.6.70.jar",
           "url": "shaurma-lib-fabric-1.21.1-0.6.70.jar",
-          "size": 939538,
-          "sha512": "998ebbae594b352bf9ef0642484a1f0cdcca1b6327b1c7e2bce19dbf201248170402c8a517061a66c6c4dcf8d975dbeec0715ce6e253eec6417b0b132926d231",
-          "sha256": "24bfa004d67fddc909f5288cb4cdbf9a14ed15b3dc2fecdb5e8f73c650214b07",
-          "sha1": "8e9dd70a759143ee43dda706f29c41d77f97408d",
-          "md5": "b20b03d6f286edc2f99c83f9e971a183"
+          "size": 939612,
+          "sha512": "949036225ad6035d0f50ef0b3c3e187e78ea7d0f39bb9a9cb3b63c314c72c7704a904981ef79dc050a3eafe5b8432732242751e678bcc0cbd611ac00f396a61f",
+          "sha256": "f3025489baadfca1bd7aee40543491f943a40f924c812fde9eb96180ffb0a10a",
+          "sha1": "d19d92f289be316e5e7ce45936f922d1681b81ae",
+          "md5": "5f03d5a5c8081ea6131cc932d4989b70"
         }
       ]
     },
@@ -84,11 +84,11 @@
         {
           "name": "shaurma-lib-fabric-1.21.1-0.6.70-sources.jar",
           "url": "shaurma-lib-fabric-1.21.1-0.6.70-sources.jar",
-          "size": 536310,
-          "sha512": "a494ed35ff1612667a0f040550f9a3cd573b494b32ee7b2b9a2fd10ef058380ad9df6fc7da37bc7554a00ef9d2ab4c1c9ed479d038a4a8bf69a05c3cf9b1d8c8",
-          "sha256": "64d54e92d1c2a62203fde25b18b24a3f7007008519761b939643dbe5f2adb389",
-          "sha1": "06ae45c3a21a5279d7c76d44f40b99621d0e3e63",
-          "md5": "d5c4c1a10de78f39db55d6bbdeafc6e5"
+          "size": 536498,
+          "sha512": "bf507ef33900fb57ed57ec1db91bf54703820588d12d6d06a8fe7cb111359aa366d64cccd16d7f69228632aacd3245a6cd5aa65f39b68415ee2152d212d65a8e",
+          "sha256": "63b635c42266ef2e2e42b7494d33eea050ca7f34ac4f25a5edcf32536e8d685f",
+          "sha1": "16d597d91865ecdebc6d34e07574075e4bc3c22f",
+          "md5": "aa2a2e1c0ae367efad94e4b39dad4272"
         }
       ]
     }

@@ -27,11 +27,11 @@
         {
           "name": "shaurma-lib-anim-fabric-1.20.1-0.6.70.jar",
           "url": "shaurma-lib-anim-fabric-1.20.1-0.6.70.jar",
-          "size": 3163754,
-          "sha512": "f1b61bbd4150f9ece36e120e1b1bb6617eb6e16e83a86981adca7878b3e0e5932b78e87dc9f47620d4736fd1a7d5111e08e0c163fba0b6d38054994202a1b716",
-          "sha256": "d288468a07e012cb412854dbefeaca90022a09a4f9c6d2211eee0bb9d4e5cebb",
-          "sha1": "5b3fc0df509dda800ac2024e0146aaeb4e604a8f",
-          "md5": "f12ef0ecd065afb8eaa74910ee5e9a56"
+          "size": 3174983,
+          "sha512": "19c521cad11ec518cfae212ab963639f08a1b18f9bcfabcf2ed0ffdec916f31c9b29c09f796ce5a378cced50943ed575602d025439c5de91eaf70b31ad12a77e",
+          "sha256": "957ff82691fc66a658795d967d1f86309009088e0157c568211d943c06515bc3",
+          "sha1": "cd3d46b269f3724b90d0a113a7df528325308301",
+          "md5": "53494e8833e0881a6878d1df2ee96a30"
         }
       ]
     },
@@ -71,11 +71,11 @@
         {
           "name": "shaurma-lib-anim-fabric-1.20.1-0.6.70.jar",
           "url": "shaurma-lib-anim-fabric-1.20.1-0.6.70.jar",
-          "size": 3163754,
-          "sha512": "f1b61bbd4150f9ece36e120e1b1bb6617eb6e16e83a86981adca7878b3e0e5932b78e87dc9f47620d4736fd1a7d5111e08e0c163fba0b6d38054994202a1b716",
-          "sha256": "d288468a07e012cb412854dbefeaca90022a09a4f9c6d2211eee0bb9d4e5cebb",
-          "sha1": "5b3fc0df509dda800ac2024e0146aaeb4e604a8f",
-          "md5": "f12ef0ecd065afb8eaa74910ee5e9a56"
+          "size": 3174983,
+          "sha512": "19c521cad11ec518cfae212ab963639f08a1b18f9bcfabcf2ed0ffdec916f31c9b29c09f796ce5a378cced50943ed575602d025439c5de91eaf70b31ad12a77e",
+          "sha256": "957ff82691fc66a658795d967d1f86309009088e0157c568211d943c06515bc3",
+          "sha1": "cd3d46b269f3724b90d0a113a7df528325308301",
+          "md5": "53494e8833e0881a6878d1df2ee96a30"
         }
       ]
     },
@@ -91,11 +91,11 @@
         {
           "name": "shaurma-lib-anim-fabric-1.20.1-0.6.70-sources.jar",
           "url": "shaurma-lib-anim-fabric-1.20.1-0.6.70-sources.jar",
-          "size": 1608929,
-          "sha512": "52c712344dca8b93812cbce2cbd4be3391c1a6e08ae313ba97dfd40c4697336426483a77939afa788ae5e49e36bd5851a4ea80a458b6b2e6f9937860b25920b2",
-          "sha256": "62781efbc4c97ed06c65e94d5b9ca75c826a053fbfedd985c3d24225cadc976e",
-          "sha1": "e28f607b8acf667f75a13d49fae355658dfda623",
-          "md5": "d06d2f9cf54ac6183474ff105b32b174"
+          "size": 1615034,
+          "sha512": "78250013d8cc1a3d211c4ebc97dd4f242f75eccb6b2530ec16b324cd77d725f554a45a33ec95d94e40d81c63a47728a6a0bddebf5c549a1b9a339b2fc4ba2fed",
+          "sha256": "58408e5b895770b07940a0efbf596e44c804d23ce8654c9e579cc25e8bf4d2bb",
+          "sha1": "965a51559b5cbc37f8f6a0bf22ce4c300795dfc4",
+          "md5": "c5a6ed5151f0b4671eeeca8e47547cc7"
         }
       ]
     }
