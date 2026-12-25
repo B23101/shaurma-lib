@@ -3,8 +3,8 @@
   <groupId>dev.shaurmalib</groupId>
   <artifactId>shaurma-lib-anim-fabric-1.20.1</artifactId>
   <versioning>
-    <latest>0.6.74</latest>
-    <release>0.6.74</release>
+    <latest>0.6.75</latest>
+    <release>0.6.75</release>
     <versions>
       <version>0.5.0</version>
       <version>0.6.0</version>
@@ -52,7 +52,8 @@
       <version>0.6.72</version>
       <version>0.6.73</version>
       <version>0.6.74</version>
+      <version>0.6.75</version>
     </versions>
-    <lastUpdated>20261225122601</lastUpdated>
+    <lastUpdated>20261225130435</lastUpdated>
   </versioning>
 </metadata>
