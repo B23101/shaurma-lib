@@ -1,0 +1,76 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.shaurmalib",
+    "module": "shaurma-lib-meta-fabric-1.20.1",
+    "version": "0.6.71",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "shaurma-lib-meta-fabric-1.20.1-0.6.71.jar",
+          "url": "shaurma-lib-meta-fabric-1.20.1-0.6.71.jar",
+          "size": 382343,
+          "sha512": "f0267ea535686ba7340c78a9fbbca33148d5d5df4f790deb2f65c3f94bd0bc443be8560fd2c562f1ceff2acd3a80c1f77ba7ac8318c63f507b477d9234c39e0b",
+          "sha256": "4c9eddb3c1f9bcd1835929af6f108a9cafa638013fc3c511d3aa8574e2b47b0a",
+          "sha1": "f0354182e539c3310acedaa75246aed528aee6a0",
+          "md5": "a8d29d82b499a6fef5c94072f64d327e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.15.11"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.92.2+1.20.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "shaurma-lib-meta-fabric-1.20.1-0.6.71.jar",
+          "url": "shaurma-lib-meta-fabric-1.20.1-0.6.71.jar",
+          "size": 382343,
+          "sha512": "f0267ea535686ba7340c78a9fbbca33148d5d5df4f790deb2f65c3f94bd0bc443be8560fd2c562f1ceff2acd3a80c1f77ba7ac8318c63f507b477d9234c39e0b",
+          "sha256": "4c9eddb3c1f9bcd1835929af6f108a9cafa638013fc3c511d3aa8574e2b47b0a",
+          "sha1": "f0354182e539c3310acedaa75246aed528aee6a0",
+          "md5": "a8d29d82b499a6fef5c94072f64d327e"
+        }
+      ]
+    }
+  ]
+}
